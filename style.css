@@ -1,0 +1,225 @@
+
+    *{
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+      box-sizing: border-box;
+    }
+header{
+  position: absolute;
+  width: 100%;
+  padding: 30px 50px;
+    background-color: #6d5c5c50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ a{
+    color: white;
+    text-decoration: none;
+    font-size: 2rem;
+    font-family: 'Neonderthaw';
+    padding-top: 10x;
+    margin-left:  55px;
+     
+}
+#smile{
+  font-family:'Neonderthaw' ;
+  color: #020202;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+     list-style:none;
+     padding-left: 3px;
+     margin-left: 5px;
+}
+.nav{
+    text-decoration: none;
+    font-family: 'Sen';
+    font-size:1.5rem;
+    border-radius: 6px;
+    text-align: center;
+    border-radius: 30px;
+    padding: 8px;
+}
+.nav:hover{
+  background-color: #e17f06bb;
+  color: white;
+}
+
+/* Section Styling */
+#about {
+  padding: 60px 0;
+  background: #fafafa;
+  text-align: center;
+}
+
+#about h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+#about p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+}
+
+/* Gallery Layout */
+#about .row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Image Styling */
+.gallery-img {
+  width: 100%;
+  max-width: 300px;
+  height: 550px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.gallery-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+ /* Parallax sections */
+    .parallax {
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      min-height: 100vh;
+      display: flex;
+      justify-content:flex-end;
+      align-items: center;
+      color: rgb(233, 116, 0);
+      font-size: 4rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 8px rgb(202, 28, 28);
+    }
+    
+    .hero { background-image: url('https://astrotalk.com/astrology-blog/wp-content/uploads/2019/11/photography-e1573563392255.jpeg'); }
+    .gallery { background-image: url('https://media.istockphoto.com/id/610259354/photo/young-woman-using-dslr-camera.jpg?s=612x612&w=0&k=20&c=gjAR4JiqA8lkGQzssSrXxo3yl-cwr5j7Hy47cy-10c4='); }
+    .contact-bg { background-image: url('https://media.istockphoto.com/id/1362516665/video/female-photographer-smiling-and-taking-photographs.jpg?s=640x640&k=20&c=xSGqKEDFujekcSXPvoTHRaBwPJtASitlhrBf19HQBwE='); }
+    #home h2{
+      font-family: 'Neonderthaw';
+       color: #e57e18;
+       font-size: 50px;
+
+    }
+    .content {
+      padding: 80px 20px;
+      text-align: center;
+      background-color: #2f2c2c24;
+      color: #020202;
+    }
+
+  
+/* Background parallax */
+.parallax-section {
+  background: url('https://www.shutterstock.com/image-photo/blur-focus-old-camera-on-260nw-2344683047.jpg') no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh; /* enough space to scroll */
+  padding: 100px 0;
+  text-align: center;
+  perspective: 1000px; /* enable 3D effect */
+}
+
+/* Heading */
+.parallax-heading {
+  font-size: 3rem;
+  color: white;
+  margin-bottom: 40px;
+}
+
+/* Wrapper creates depth illusion */
+.parallax-wrapper {
+  transform-style: preserve-3d;
+}
+
+/* White box "arrives slower" */
+.parallax-card {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+
+  /* STICKY part */
+  position: sticky;
+  top: 100px;
+
+  /* PARALLAX part */
+  transform: translateZ(60px) scale(0.9); 
+}
+
+    .video-section {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 8px black;
+      overflow: hidden;
+    }
+
+    .bg-video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .overlay-text {
+      position: relative;
+      z-index: 1;
+      padding: 20px 40px;
+      background: rgba(33, 32, 32, 0.43);
+      border-radius: 10px;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    /* Social icons */
+    .social-icons a {
+      color: white;
+      font-size: 1.8rem;
+      margin: 0 15px;
+      display: inline-block;
+      transition: transform 0.3s, color 0.3s;
+    }
+    .social-icons a:hover {
+      transform: scale(1.2);
+    }
+    .social-icons .fa-whatsapp:hover { color: #25D366; }
+    .social-icons .fa-instagram:hover { color: #e72c77; }
+    .social-icons .fa-facebook:hover { color: #1877F2; }
+ 
